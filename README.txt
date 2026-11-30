@@ -1,5 +1,3 @@
-# EMI-GII IT Ticketing — Installable Mobile App
-
 ## What this package does
 This is an installable Progressive Web App (PWA) shell for mobile access to your existing Google Apps Script IT Ticketing System. It opens the existing deployed portal in a full-screen mobile frame.
 
